@@ -1,0 +1,22 @@
+{
+  "status.title": "État",
+  "status.waiting": "En attente d'une partie",
+  "status.inGame": "Partie en cours, overlay affiché",
+  "status.unsupported": "Partie en cours dans un mode non pris en charge, overlay masqué",
+  "status.error": "Le jeu répond, mais la lecture a échoué :",
+  "borderless.title": "Avant ta première partie",
+  "borderless.body": "L'overlay ne peut s'afficher que si le jeu est en mode « Sans bordure ». Dans League of Legends : Options → Vidéo → Mode de fenêtre → Sans bordure.",
+  "borderless.done": "C'est réglé",
+  "shortcuts.title": "Raccourcis",
+  "shortcuts.toggle": "Afficher ou masquer l'overlay",
+  "shortcuts.move": "Déplacer l'overlay",
+  "shortcuts.error": "Raccourci indisponible, sans doute déjà pris par une autre application :",
+  "dev.title": "Développement",
+  "dev.testMode": "Afficher aussi l'overlay dans les autres modes de la Faille, dont l'Outil d'entraînement",
+  "dev.recorder": "Enregistrer les données de la partie, pseudos remplacés (à couper pendant les mesures de performance)",
+  "overlay.moveHint": "Glisse pour déplacer",
+  "tray.open": "Ouvrir",
+  "tray.quit": "Quitter",
+  "legal.fr": "Rift Coach n'est pas approuvé par Riot Games et ne reflète pas les opinions de Riot Games ni de quiconque participe officiellement à la production ou à la gestion des propriétés de Riot Games. Riot Games et toutes les propriétés associées sont des marques commerciales ou déposées de Riot Games, Inc.",
+  "legal.en": "Rift Coach is not endorsed by Riot Games and does not reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc."
+}

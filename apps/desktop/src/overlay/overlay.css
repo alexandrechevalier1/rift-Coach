@@ -1,0 +1,43 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+  user-select: none;
+}
+
+#panel {
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: rgb(12 16 24 / 72%);
+  color: #f2f4f8;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Clicks must reach the panel, which is the drag handle. */
+#panel > span {
+  pointer-events: none;
+}
+
+#clock {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+#hint {
+  font-size: 11px;
+}
+
+.moving #panel {
+  border-color: #5cc8ff;
+  cursor: move;
+}

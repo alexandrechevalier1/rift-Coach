@@ -1,0 +1,15 @@
+node_modules/
+dist/
+target/
+apps/desktop/src-tauri/gen/schemas/
+*.log
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
+.vscode/
+.idea/
+# Mesures et enregistrements de parties
+tools/perf/results/
+recordings/
