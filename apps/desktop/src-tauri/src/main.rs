@@ -65,6 +65,16 @@ fn update_settings(
 
 fn main() {
     tauri::Builder::default()
+        // Must stay the first plugin. When the app is started a second time, the
+        // new copy exits and this code runs in the copy that is already open.
+        .plugin(tauri_plugin_single_instance::init(|app, _args, _folder| {
+            let app = app.clone();
+            // Windows does not allow creating a web page while it is delivering
+            // this kind of message, hence the separate thread.
+            std::thread::spawn(move || {
+                let _ = windows::open_main(&app, true);
+            });
+        }))
         .plugin(tauri_plugin_global_shortcut::Builder::new().build())
         .invoke_handler(tauri::generate_handler![get_state, update_settings])
         .setup(|app| {
