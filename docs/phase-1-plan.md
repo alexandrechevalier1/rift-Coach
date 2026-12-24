@@ -69,3 +69,24 @@ Choix important : le Rust reste mince (fenêtres, réseau local, TLS, raccourcis
 1. Windows : installer l'artefact, passer le jeu en « Sans bordure », lancer une partie d'entraînement, vérifier que le chronomètre est juste, que les clics traversent, que les raccourcis marchent et que le jeu ne perd pas le focus. Lancer `measure.ps1` pendant 10 min, puis le protocole PresentMon.
 2. macOS M1 : même chose avec le `.dmg` (« Ouvrir quand même » dans Réglages Système), `measure.sh` et le compteur FPS du jeu.
 3. Critère : overlay visible au-dessus du jeu sur les deux OS, et les trois plafonds respectés. Sinon, je te présente les mesures et les options (dont un overlay natif sans WebView) avant d'aller plus loin.
+
+## Résultats
+
+Essai du 24/12/2026, Windows, vrai jeu (Outil d'entraînement), version 0.1.2.
+
+| Point | Résultat |
+|---|---|
+| Overlay au-dessus du jeu | OK |
+| Chronomètre calé sur celui du jeu | OK |
+| Afficher, masquer, déplacer, position enregistrée | OK (la 0.1.1 ne réagissait pas en jeu, voir phase-0.md, 1.4) |
+| Fin de partie | OK : l'overlay se ferme et la fenêtre principale revient. Le chronomètre continue pendant l'écran de victoire, tant que le jeu tourne |
+| CPU, 1 min en partie | 0,07 % en moyenne, max 0,73 % (plafond 2 %) |
+| RAM propre aux processus | 84 Mo max (plafond 250 Mo) |
+| RAM totale, mémoire partagée comptée plusieurs fois | 379 Mo max : dépasse 250 Mo. Le choix de la mesure qui fait foi reste à faire |
+| FPS (2560 × 1440, très élevé, fenêtré) | Environ 273 sans plafond, stable à 144 avec. Alexandre estime la variation entre 2 et 5 %, sans gêne en jeu. Pas de comparaison mesurée : le plafond de 2 % n'est donc pas confirmé |
+
+L'enregistreur était actif pendant la mesure, qui n'a duré qu'une minute.
+
+Reste à faire sur Windows : une vraie partie normale ou classée, et une mesure de 10 min. Mesurer les FPS avec PresentMon si un ami constate une baisse.
+
+macOS : la version compile, mais l'essai est reporté, faute de Mac disponible. L'affichage au-dessus du jeu en plein écran reste à prouver.
