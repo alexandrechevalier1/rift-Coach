@@ -15,8 +15,8 @@ RAM 250 Mo (tous processus, WebView comprise), CPU 2 % machine, FPS −2 %, API 
 
 ## Organisation
 - Rust (`apps/desktop/src-tauri`) : mince. Fenêtres, polling, TLS, raccourcis, stockage. Commenter tout ce qui n'est pas évident (le propriétaire ne connaît pas Rust).
-- Logique métier en TypeScript pur et testé (`packages/engines`), sans dépendance à Tauri.
-- Serveur (`server`) : proxy mince, 10 ms de CPU par requête, ne décode pas les JSON de parties.
+- Logique métier en TypeScript pur et testé (`packages/engines`, à créer en phase 3), sans dépendance à Tauri.
+- Serveur (`server`, à créer en phase 2) : proxy mince, 10 ms de CPU par requête, ne décode pas les JSON de parties.
 - Code et noms en anglais. Interface en français via `apps/desktop/src/i18n`. Explications au propriétaire en français.
 
 ## Méthode
